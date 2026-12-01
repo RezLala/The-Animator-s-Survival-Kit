@@ -27,7 +27,7 @@ Richard Williams' course, drawings and words belong to their rights holders. Thi
 | 11 | | Not started |
 | 12 | | Not started |
 | 13 | | Not started |
-| 14 | | Not started |
+| 14 | [Dialogue 2](lessons/14.Dialogue.2/NOTES.md) | Studied, 5 practice files |
 | 15 | [Directing and Performance](lessons/15.Directing.and.Performance/NOTES.md) | Studied, 5 practice files |
 | 16 | [Putting It All Together](lessons/16.Putting.It.All.Together/NOTES.md) | Studied, 4 practice files |
 
