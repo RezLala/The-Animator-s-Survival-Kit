@@ -24,7 +24,7 @@ Richard Williams' course, drawings and words belong to their rights holders. Thi
 | 08 | | Not started |
 | 09 | | Not started |
 | 10 | | Not started |
-| 11 | | Not started |
+| 11 | [Vibrates](lessons/11.Vibrates/NOTES.md) | Studied, 6 practice files |
 | 12 | [Anticipation and Accents](lessons/12.Anticipation.and.Accents/NOTES.md) | Studied, 6 practice files |
 | 13 | [Dialogue 1](lessons/13.Dialogue.1/NOTES.md) | Studied, 5 practice files |
 | 14 | [Dialogue 2](lessons/14.Dialogue.2/NOTES.md) | Studied, 5 practice files |
