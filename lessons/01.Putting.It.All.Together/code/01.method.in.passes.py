@@ -1,4 +1,4 @@
-"""Practice for SK16.03 to SK16.06: one hop built in the lesson's order.
+"""Practice for SK01.03 to SK01.06: one hop built in the lesson's order.
 
 Keys first (circled), then extremes, then passing positions, then straight ahead runs
 that add one part at a time: body, arm, head, tail.

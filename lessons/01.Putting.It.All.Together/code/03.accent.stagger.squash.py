@@ -1,4 +1,4 @@
-"""Practice for SK16.08 and SK16.11 to SK16.13: weight, accents, stagger exposures, squash and stretch."""
+"""Practice for SK01.08 and SK01.11 to SK01.13: weight, accents, stagger exposures, squash and stretch."""
 import math
 
 from kit import BLUE, INK, RED, SOFT, Sheet, ease, hopper, mix, shade

@@ -1,4 +1,4 @@
-"""Practice for SK16.14, SK16.15 and the timing table: two different walks, a four frame step run, dialogue that goes somewhere."""
+"""Practice for SK01.14, SK01.15 and the timing table: two different walks, a four frame step run, dialogue that goes somewhere."""
 import math
 
 from kit import BLUE, INK, RED, SOFT, Sheet, chain, ease, hopper, knee, mix, shade
