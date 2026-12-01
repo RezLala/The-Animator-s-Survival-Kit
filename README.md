@@ -17,7 +17,7 @@ Richard Williams' course, drawings and words belong to their rights holders. Thi
 | 01 | | Not started |
 | 02 | | Not started |
 | 03 | | Not started |
-| 04 | | Not started |
+| 04 | [More Timing and More Spacing](lessons/04.More.Timing.and.More.Spacing/NOTES.md) | Studied, 7 practice files |
 | 05 | [Building Walks](lessons/05.Building.Walks/NOTES.md) | Studied, 6 practice files |
 | 06 | [Flexibility in a Walk](lessons/06.Flexibility.in.a.Walk/NOTES.md) | Studied, 6 practice files |
 | 07 | [Sneaks, Runs and Animal Action](lessons/07.Sneaks.Runs.and.Animal.Action/NOTES.md) | Studied, 7 practice files |
