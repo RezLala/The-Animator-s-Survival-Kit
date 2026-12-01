@@ -1,4 +1,4 @@
-"""Practice for SK02.19 to SK02.23: the eyes lead, a seven drawing blink, pupil with the lid, out of phase blinks."""
+"""Practice for SK15.19 to SK15.23: the eyes lead, a seven drawing blink, pupil with the lid, out of phase blinks."""
 from kit import BLUE, INK, RED, SOFT, Sheet, eye, shade
 
 # The seven drawings: two small steps and one big one going down, the same coming up.

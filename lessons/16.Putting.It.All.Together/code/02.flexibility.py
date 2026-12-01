@@ -1,4 +1,4 @@
-"""Practice for SK01.09 and SK01.10: flexibility.
+"""Practice for SK16.09 and SK16.10: flexibility.
 
 Top: an arm slams down stiffly, all joints together, then with the joints breaking one after another.
 Bottom: overlapping action, one thing at a time: eyes, then head, then hair.

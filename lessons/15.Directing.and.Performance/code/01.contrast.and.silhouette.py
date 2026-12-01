@@ -1,4 +1,4 @@
-"""Practice for SK02.05, SK02.06 and SK02.10 to SK02.12: contrasting shapes, clear silhouettes, clear colour."""
+"""Practice for SK15.05, SK15.06 and SK15.10 to SK15.12: contrasting shapes, clear silhouettes, clear colour."""
 from PIL import Image, ImageDraw
 
 from kit import BLUE, INK, RED, SOFT, Sheet, curve, oval_points

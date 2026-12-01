@@ -1,4 +1,4 @@
-"""Practice for SK02.14 and SK02.24 to SK02.26: hook-ups across a cut, a bar sheet, one beat for different walkers."""
+"""Practice for SK15.14 and SK15.24 to SK15.26: hook-ups across a cut, a bar sheet, one beat for different walkers."""
 import math
 
 from kit import BLUE, INK, RED, SOFT, Sheet, curve, mix, shade

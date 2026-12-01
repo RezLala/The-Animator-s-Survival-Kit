@@ -12,12 +12,10 @@ A learning repository: lesson walkthroughs, practice code and test pictures for 
 Richard Williams' course, drawings and words belong to their rights holders. This is an independent study, not affiliated with or approved by them. To learn from the course itself, get it from its official publisher.
 
 ## Lessons
-Numbered in the order we study them, which is not the order of the course.
-
 | No. | Lesson | Status |
 |---|---|---|
-| 01 | [Putting It All Together](lessons/01.Putting.It.All.Together/NOTES.md) | Studied, 4 practice files |
-| 02 | [Directing and Performance](lessons/02.Directing.and.Performance/NOTES.md) | Studied, 5 practice files |
+| 01 | | Not started |
+| 02 | | Not started |
 | 03 | | Not started |
 | 04 | | Not started |
 | 05 | | Not started |
@@ -30,15 +28,15 @@ Numbered in the order we study them, which is not the order of the course.
 | 12 | | Not started |
 | 13 | | Not started |
 | 14 | | Not started |
-| 15 | | Not started |
-| 16 | | Not started |
+| 15 | [Directing and Performance](lessons/15.Directing.and.Performance/NOTES.md) | Studied, 5 practice files |
+| 16 | [Putting It All Together](lessons/16.Putting.It.All.Together/NOTES.md) | Studied, 4 practice files |
 
 ## How each lesson is laid out
 ```
 lessons/
-  01.Putting.It.All.Together/
+  16.Putting.It.All.Together/
     NOTES.md      the lesson walkthrough, section by section
     code/         practice code for this lesson
     drawings/     the test picture from each practice file
 ```
-Start a new lesson from [the template](lessons/Template/NOTES.md). Point IDs are `SK`, the lesson number, a dot and the point number, for example `SK01.01`.
+Start a new lesson from [the template](lessons/Template/NOTES.md). Point IDs are `SK`, the lesson number, a dot and the point number, for example `SK16.01`.

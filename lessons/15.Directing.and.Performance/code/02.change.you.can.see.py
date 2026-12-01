@@ -1,4 +1,4 @@
-"""Practice for SK02.07 and SK02.08: put the change of expression where the audience can see it."""
+"""Practice for SK15.07 and SK15.08: put the change of expression where the audience can see it."""
 from kit import BLUE, INK, RED, SOFT, Sheet, blend, curve, ease, face, mix, pose, shade
 
 LAST = 36

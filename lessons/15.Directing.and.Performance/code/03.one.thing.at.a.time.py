@@ -1,4 +1,4 @@
-"""Practice for SK02.09 and SK02.15 to SK02.18: one thing at a time, and a face that is seen to think."""
+"""Practice for SK15.09 and SK15.15 to SK15.18: one thing at a time, and a face that is seen to think."""
 from kit import BLUE, INK, RED, SOFT, Sheet, blend, ease, face, pose, shade
 
 PLEASED = pose(turn=0.5, lid=0.5, pupil=(0.3, 0.1), smile=1.0, brow_l=0.4, brow_r=0.4)
