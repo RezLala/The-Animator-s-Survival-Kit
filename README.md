@@ -14,7 +14,7 @@ Richard Williams' course, drawings and words belong to their rights holders. Thi
 ## Lessons
 | No. | Lesson | Status |
 |---|---|---|
-| 01 | | Not started |
+| 01 | [Starting Right](lessons/01.Starting.Right/NOTES.md) | Studied, 6 practice files |
 | 02 | [Timing and Spacing](lessons/02.Timing.and.Spacing/NOTES.md) | Studied, 6 practice files |
 | 03 | [Working Methods](lessons/03.Working.Methods/NOTES.md) | Studied, 6 practice files |
 | 04 | [More Timing and More Spacing](lessons/04.More.Timing.and.More.Spacing/NOTES.md) | Studied, 7 practice files |
