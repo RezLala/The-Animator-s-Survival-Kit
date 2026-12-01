@@ -20,7 +20,7 @@ Richard Williams' course, drawings and words belong to their rights holders. Thi
 | 04 | | Not started |
 | 05 | | Not started |
 | 06 | | Not started |
-| 07 | | Not started |
+| 07 | [Sneaks, Runs and Animal Action](lessons/07.Sneaks.Runs.and.Animal.Action/NOTES.md) | Studied, 7 practice files |
 | 08 | [Flexibility](lessons/08.Flexibility/NOTES.md) | Studied, 6 practice files |
 | 09 | [Overlapping Action and Weight](lessons/09.Overlapping.Action.and.Weight/NOTES.md) | Studied, 6 practice files |
 | 10 | [Takes](lessons/10.Takes/NOTES.md) | Studied, 6 practice files |
