@@ -1,0 +1,22 @@
+# Course material never goes in this repository
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+*.ass
+*transcript*
+words*.json
+Private/
+
+# Pictures and clips are allowed only where our own code writes them
+*.png
+*.jpg
+*.jpeg
+*.gif
+!lessons/*/drawings/**
